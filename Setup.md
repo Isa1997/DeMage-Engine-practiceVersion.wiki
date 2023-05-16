@@ -18,4 +18,6 @@ In case nugget packages are not installed automatically, you will need following
 1) Setup main project to `Game`
 ![image](https://github.com/Isa1997/DeMage-Engine-practiceVersion/assets/30319996/13add354-6c2c-4671-aea2-acdb848f5adf)
 2) Choose config and run 
+
+
 ![image](https://github.com/Isa1997/DeMage-Engine-practiceVersion/assets/30319996/35576d9a-c38b-4daf-bebf-4d74d59ed3a1)
